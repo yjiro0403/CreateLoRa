@@ -1,10 +1,15 @@
 # System
 .DS_Store
 
-# Large files
+# Large files & Data Directories
 *.safetensors
 *.zip
 *.ckpt
+
+# Directories to ignore (User specified)
+img/
+lora/
+model/
 
 # Python
 __pycache__/
